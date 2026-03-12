@@ -1,0 +1,23 @@
+paligemma-3b-pt-224/
+
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Python =====
+__pycache__/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Environments =====
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# === WSL ===
+*:Zone.Identifier%                                                                                                                                                                      
